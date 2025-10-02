@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e4d6fd;
+        }
+
+        /* Menú */
+        .gustos ul {
+            background-color: #e29cf3;
+            list-style: none;
+            display: flex;
+            padding: 0;
+            margin: 0;
+            justify-content: flex-end;
+        }
+
+        .gustos ul li a {
+            text-decoration: none;  
+            padding: 15px 20px;
+            color: black;
+            display: block;
+        }
+
+        .gustos ul li a:hover {
+            background-color: #C5A3FF;
+        }
+
+        /* Encabezado */
+        h1 {
+            text-align: center;
+            margin: 30px 0 10px;
+            color: #6b38f8;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 18px;
+            color: #333;
+        }
+
+        /* Secciones */
+        section {
+            text-align: center;
+            margin: 30px auto;
+            max-width: 900px;
+            padding: 20px;
+        }
+
+        section h2 {
+            color: #6A0DAD;
+            margin-bottom: 10px;
+        }
+
+        section p {
+            margin-bottom: 15px;
+        }
+
+        .contenedor {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .caja {
+            background: #eda1fa;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+            width: 250px;
+            padding: 15px;
+        }
+
+        .caja img {
+            width: 100%;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Menú -->
+    <nav class="gustos">
+        <ul>
+            <li style="background-color: #a871b8;"><a href="Inicio.html">Inicio</a></li>
+            <li><a href="Deportes.html">Deportes</a></li>
+            <li><a href="Hobbies.html">Hobbies</a></li>
+            <li><a href="Materias.html">Materias</a></li>
+        </ul>
+    </nav>
+
+    <!-- Título -->
+    <h1>Mis gustos y pasatiempos</h1>
+    <p class="intro">En esta página conocerás un poco sobre mi como los deportes que me gustan, mis materias favoritas y mis hobbies.</p>
+
+    <!-- Secciones -->
+    <section>
+        <h2>Deportes</h2>
+        <p>Me gusta mantenerme activa de vez en cuando y divertirme jugando deportes con amigos.</p>
+        <div class="contenedor">
+            <div class="caja">
+                <img src="https://www.shutterstock.com/image-vector/athletes-different-summer-disciplines-color-600nw-2424616089.jpg" alt="Deporte">
+                <p>El deporte enseña disciplina y trabajo en equipo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Materias favoritas</h2>
+        <p>En el colegio me gustan algunas materias y en esas me desatco.</p>
+        <div class="contenedor">
+            <div class="caja">
+                <img src="https://pt.quizur.com/_image?href=https://dev-beta.quizur.com/storage/v1/object/public//imagens//20182381/ad9f241c-6ee3-49b8-84d3-43c2cd908f52.png&w=600&h=600&f=webp">
+                <p>Artes es una de mis favoritas ya que me permite expesar mi creatividad de forma libre.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Hobbies</h2>
+        <p>En mi tiempo libre me gusta hacer cosas que me relajan y me inspiran.</p>
+        <div class="contenedor">
+            <div class="caja">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjNiqB0qyeWTwmv8cb_cGkP0YKclQt1nyuy8EwpnIqqoc_d3aPs04WTjSqvuJGWNbvcKU&usqp=CAU" alt="Hobby">
+                <p>Uno de mis pasatiempos favoritos es conocer nuevos lugares,dibujar y dormir.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
